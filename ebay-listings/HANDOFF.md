@@ -15,6 +15,7 @@ Build a tool that manages my eBay listings of LEGO sets and minifigures through 
 - **First priority: creating new listings.** Repricing comes after.
 - **Hosting: AWS Lambda.** eBay calls need no fixed IP. The BrickLink pricing calls will need a VPC + NAT with an Elastic IP; a NAT Gateway costs about $32+/month, a NAT instance much less. Decide when pricing is built.
 - **Workflow:** plan (no API calls) -> stage (inventory item + UNPUBLISHED offer) -> publish (needs explicit approval and named SKUs).
+- **Language: TypeScript** (Node 22). **Deployment: AWS CDK.** **Settings and secrets: SSM Parameter Store** under `/ebay-listings/<env>/`, created outside CDK so secrets stay out of templates.
 
 ## Open questions (original; resolved above)
 1. Were my existing listings created on eBay.com (Trading-model) or through the Inventory API? This decides which listing API to use:
