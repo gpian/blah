@@ -1,0 +1,33 @@
+# Example listing spec. Copy and edit; run `ebay-listings plan <file>` first.
+defaults:
+  # LEGO Complete Sets & Packs. Verify category IDs (and minifigure category)
+  # with eBay's Taxonomy API before staging in production.
+  category_id: "19006"
+  quantity: 1
+
+listings:
+  - sku: SET-10305-1-NEW
+    kind: set
+    item_number: 10305-1        # BrickLink item number
+    title: LEGO Icons Lion Knights' Castle 10305 New Sealed
+    description: |
+      LEGO Icons 10305 Lion Knights' Castle. New, factory sealed box.
+    condition: NEW
+    price: 399.99
+    images:
+      - https://example.com/photos/10305-front.jpg
+    aspects:
+      LEGO Set Number: ["10305"]
+      LEGO Theme: ["Icons"]
+
+  - sku: MINIFIG-SW0001-USED
+    kind: minifig
+    item_number: sw0001
+    category_id: "19001"        # check: LEGO minifigures category
+    title: LEGO Star Wars Minifigure sw0001 Battle Droid Used
+    description: Used minifigure, complete, light play wear.
+    condition: USED_EXCELLENT
+    condition_description: Light play wear on torso print.
+    price: 4.99
+    images:
+      - https://example.com/photos/sw0001.jpg
