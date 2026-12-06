@@ -10,7 +10,13 @@ Build a tool that manages my eBay listings of LEGO sets and minifigures through 
 - Do NOT plan around eBay's Marketplace Insights API (sold data): it's a limited release and production access is effectively unavailable.
 - Build on modern eBay APIs (REST / GraphQL), not the legacy XML Trading API, which eBay is phasing out.
 
-## Open questions (resolve first, ask me)
+## Resolved (2026-12-06)
+- **Listing API: Inventory API** (`/sell/inventory/v1`). There are only 12 existing listings (created on eBay.com); they will be recreated through the new tool, not migrated or kept on GraphQL.
+- **First priority: creating new listings.** Repricing comes after.
+- **Hosting: AWS Lambda.** eBay calls need no fixed IP. The BrickLink pricing calls will need a VPC + NAT with an Elastic IP; a NAT Gateway costs about $32+/month, a NAT instance much less. Decide when pricing is built.
+- **Workflow:** plan (no API calls) -> stage (inventory item + UNPUBLISHED offer) -> publish (needs explicit approval and named SKUs).
+
+## Open questions (original; resolved above)
 1. Were my existing listings created on eBay.com (Trading-model) or through the Inventory API? This decides which listing API to use:
    - Listings made on the site -> **GraphQL Listing API** (`sell/listing`): `sellerListingSearch`, `sellerListings`, `updateListing`, `bulkUpdateInventory`, `relistListing`, `endListing`, `createListing`.
    - Fresh start / code-created listings -> **Inventory API** (`/sell/inventory/v1`). `bulkMigrateListing` can convert existing listings, but check the docs for whether that conversion can be reversed before running it on the whole store.
