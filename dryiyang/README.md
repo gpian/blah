@@ -40,6 +40,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 32 | [Exhibition](32-exhibition/) | Museum hall: vertical scroll drives a horizontal walk through rooms with wall labels; keyboard focus and nav links scroll the hall; plain vertical rooms on phones, without JS or with reduced motion |
 | 33 | [A Letter](33-letter/) | Envelope with wax seal opens (flap animation) to a personal letter built from the site’s own text; enclosures (services, CV, book, blog clippings, testimonials) and a reply postcard; letter shown directly without JS |
 | 34 | [Soft](34-soft/) | Neumorphic (raised/inset) interface; audience selector highlights matching services with a live status; whole-page English/中文 toggle using the site’s Chinese text, remembered across visits |
+| 35 | [Daylight](35-daylight/) | Scroll-driven sky that interpolates through six colour stops (dawn → night) with a sun/moon on an SVG arc, stars at night, and an hour-of-day header that tracks the section in view |
 
 ## Shared pieces
 
