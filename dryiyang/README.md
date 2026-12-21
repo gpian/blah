@@ -31,6 +31,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 23 | `23-broadsheet` | Newspaper front page with a blackletter masthead | English / 中文 edition toggle using the site’s own Chinese page (saved), today’s dateline, CSS columns, print stylesheet and print button |
 | 24 | `24-aurora` | Dark aurora sky with frosted-glass cards | CSS-only drifting aurora, scroll-linked word-by-word reveal (full text kept for screen readers), pointer glow and tilt on fine pointers, all motion off with reduced motion |
 | 25 | `25-bauhaus` | Bauhaus geometry in red, blue and yellow | Shape tiles as an accordion (one open, `aria-expanded`, all open without JS), pointer-parallax hero composition, colour-block contact grid |
+| 26 | `26-papercut` | Layered paper landscape with parallax depth | Four SVG hill layers moving at different speeds, SVG-noise paper texture, cards unfold (rotateX) on entry, header turns solid on scroll, static with reduced motion |
 
 ## Shared pieces
 
