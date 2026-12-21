@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Yi Yang 杨意 — Terminal</title>
+<meta name="description" content="Dr. Yi Yang, clinical psychologist and supervisor, in English and Mandarin: therapy, groups, evaluation, supervision and consultation.">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className += " js";</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#cmd">Skip to command line</a>
+<div class="win">
+  <header class="bar">
+    <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="ttl">guest@dryiyang: ~</span>
+    <a class="exit" href="../index.html">All redesigns</a>
+  </header>
+
+  <main id="main" class="term">
+    <h1 class="sr">Dr. Yi Yang 杨意 — clinical psychologist</h1>
+    <p class="banner" aria-hidden="true"><span class="ps">~/</span>yi-yang <span lang="zh-CN">杨意</span><span class="cursor"></span></p>
+    <p class="hello">Clinical psychologist &amp; supervisor. English &amp; Mandarin Chinese. Licensed in Massachusetts and California.</p>
+    <p class="muted js-only">Type a command, or choose one below. Try <kbd>help</kbd>.</p>
+
+    <div id="out" class="out" aria-live="polite"></div>
+
+    <form id="prompt" class="prompt js-only" autocomplete="off">
+      <label for="cmd"><span class="ps">guest@dryiyang</span>:<span class="path">~</span>$<span class="sr"> command</span></label>
+      <input id="cmd" name="cmd" spellcheck="false" autocapitalize="off" autocomplete="off" enterkeyhint="go" aria-describedby="cmd-hint">
+      <span id="cmd-hint" class="sr">Commands: help, about, services, groups, approach, voices, blog, videos, book, contact, subscribe, lang, clear. Use Tab to complete and the up and down arrows for history.</span>
+    </form>
+
+    <nav class="chips js-only" aria-label="Commands" id="chips"></nav>
+
+    <!-- Every command's output lives here as plain HTML: shown as a document without JS -->
+    <div class="docs" id="docs">
+      <section data-cmd="about" aria-labelledby="d-about">
+        <h2 id="d-about"><span class="pre">$ </span>about</h2>
+        <div class="split">
+          <img src="../assets/img/portrait-cut.jpg" alt="Dr. Yi Yang" width="300" height="300" loading="lazy">
+          <div>
+            <p>I deeply respect everyone I work with. I listen to the unspoken. I genuinely see the wonderfulness in people and the hopes amid the struggles. Collaboratively, our work brings out a more peaceful and meaningful way of living. The most rewarding aspect of my approach is: It works!</p>
+            <dl class="kv">
+              <dt>education</dt><dd>MSc. Oxford · Ph.D. Cornell · Postdoc Harvard Medical School</dd>
+              <dt>role</dt><dd>Director of China Psychoeducation, Center for Cross Cultural Student Emotional Wellness</dd>
+              <dt>languages</dt><dd>English, <span lang="zh-CN">中文</span></dd>
+              <dt>licensed</dt><dd>Massachusetts, California</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section data-cmd="services" aria-labelledby="d-services">
+        <h2 id="d-services"><span class="pre">$ </span>services</h2>
+        <table class="ls">
+          <caption class="sr">Services</caption>
+          <tbody>
+            <tr><th scope="row">psychotherapy/</th><td>Adults, adolescents, and couples, in English and Mandarin. A safe environment and a trustful relationship come first.</td></tr>
+            <tr><th scope="row">groups/</th><td>Skills, support and process groups. Run <code>groups</code>.</td></tr>
+            <tr><th scope="row">evaluation/</th><td>If you are wondering if you have depression, anxiety, or just something seems to be wrong, I am here to evaluate the situation and make recommendations.</td></tr>
+            <tr><th scope="row">telehealth/</th><td>A secure, HIPAA-compliant live video-conferencing platform for evaluation, diagnosis, and treatment.</td></tr>
+            <tr><th scope="row">supervision/</th><td>For licensed and to-be-licensed mental health professionals, to foster treatment efficacy and professional growth.</td></tr>
+            <tr><th scope="row">schools/</th><td>Consultation with counselors and staff to develop effective interventions for international students.</td></tr>
+            <tr><th scope="row">workshops/</th><td>For Employee Resource Groups, on issues that bridge mental wellness and cultural understanding. Former clients include MIT and Broad Institute of MIT and Harvard.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section data-cmd="groups" aria-labelledby="d-groups">
+        <h2 id="d-groups"><span class="pre">$ </span>groups</h2>
+        <ul class="tree">
+          <li>DBT Skills System</li><li>social anxiety</li><li>anger management</li><li>SMART Recovery</li><li>meditation</li><li>process groups</li><li>support groups for family members whose child has mental disorders</li>
+        </ul>
+      </section>
+
+      <section data-cmd="approach" aria-labelledby="d-approach">
+        <h2 id="d-approach"><span class="pre">$ </span>approach</h2>
+        <p>I integrate DBT, CBT, psychodynamic, and multiculturalism, tailored to each person.</p>
+        <p>Seven years ago, while ending treatment for a patient with severe mental disturbances and trauma history, I asked my supervisor what had worked in the treatment. I will always remember what she said:</p>
+        <blockquote><p>“It’s the way you look at her. She starts to look at herself the way you look at her and see the person you see.”</p></blockquote>
+      </section>
+
+      <section data-cmd="voices" aria-labelledby="d-voices">
+        <h2 id="d-voices"><span class="pre">$ </span>voices</h2>
+        <blockquote><p>Our sessions have brought me to living a truer and fuller version of myself. Yi changed me and changed my life.</p></blockquote>
+        <blockquote><p lang="zh-CN">“一语中的” 一直很困惑的问题被老师一语中的，一下子找到了问题所在。</p></blockquote>
+      </section>
+
+      <section data-cmd="blog" aria-labelledby="d-blog">
+        <h2 id="d-blog"><span class="pre">$ </span>blog</h2>
+        <ol class="posts" id="posts"></ol>
+        <p><a href="https://www.dryiyang.com/blog/">All 130 articles →</a></p>
+      </section>
+
+      <section data-cmd="videos" aria-labelledby="d-videos">
+        <h2 id="d-videos"><span class="pre">$ </span>videos</h2>
+        <ol class="posts" id="videos"></ol>
+        <p><a href="https://www.youtube.com/@yiyang3170">YouTube: Yi Yang 杨意 →</a></p>
+      </section>
+
+      <section data-cmd="book" aria-labelledby="d-book">
+        <h2 id="d-book"><span class="pre">$ </span>book</h2>
+        <div class="split">
+          <img src="../assets/img/book.png" alt="Book cover" width="300" height="300" loading="lazy">
+          <div>
+            <p lang="zh-CN" class="big">《我的孩子抑郁了，我却以为他只是不开心》</p>
+            <div id="stores" class="stores"></div>
+          </div>
+        </div>
+      </section>
+
+      <section data-cmd="contact" aria-labelledby="d-contact">
+        <h2 id="d-contact"><span class="pre">$ </span>contact</h2>
+        <p>If you have any questions or comments, please don’t hesitate to get in touch.</p>
+        <dl class="kv">
+          <dt>phone</dt><dd><a href="tel:+16175204966">+1 617 520 4966</a></dd>
+          <dt>email</dt><dd><a href="mailto:yiyangphd@gmail.com">yiyangphd@gmail.com</a></dd>
+          <dt>email (cn)</dt><dd><a href="mailto:yiyangphd@qq.com">yiyangphd@qq.com</a></dd>
+          <dt>wechat</dt><dd>DrYiYang <span lang="zh-CN">杨意谈心</span></dd>
+          <dt>directory</dt><dd><a href="https://tinyurl.com/yiyangphd">Psychology Today</a></dd>
+        </dl>
+      </section>
+
+      <section data-cmd="subscribe" aria-labelledby="d-sub">
+        <h2 id="d-sub"><span class="pre">$ </span>subscribe</h2>
+        <form class="nl" id="nl" method="post" target="_blank" action="https://www.dryiyang.com/contact/">
+          <label for="nl-email">Stay Connected for the Latest Resources</label>
+          <div class="row"><span aria-hidden="true">email&gt;</span><input id="nl-email" type="email" name="EMAIL" required autocomplete="email"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><button type="submit">[ subscribe ]</button></div>
+        </form>
+      </section>
+
+      <section data-cmd="lang" aria-labelledby="d-lang" lang="zh-CN">
+        <h2 id="d-lang"><span class="pre">$ </span>lang zh</h2>
+        <p>杨意 — 临床心理学家，督导。武汉大学法学、华中师范大学心理学双学士，牛津大学实验心理学硕士，康奈尔大学发展心理学博士，哈佛大学医学院教学医院临床心理学博士后。</p>
+        <p>我深深尊重与我共事的每一个人，倾听ta们的言外之意和难以表达的心绪，真切地看到每个人独特的美好以及艰难中透出的希望。</p>
+        <p>微信公众号：杨意谈心 · 邮箱：<a href="mailto:yiyangphd@qq.com">yiyangphd@qq.com</a></p>
+      </section>
+    </div>
+  </main>
+  <footer class="foot">
+    <p><strong>If you are in crisis, call or text 988 (US) or go to the nearest emergency room.</strong></p>
+    <p>© Dr. Yi Yang <span lang="zh-CN">杨意</span> · Content from dryiyang.com</p>
+  </footer>
+</div>
+<script src="../assets/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

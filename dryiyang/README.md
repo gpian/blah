@@ -36,6 +36,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 28 | `28-split` | Split screen with a sticky, crossfading image panel | Panel and progress dots follow the section crossing mid-screen, header link marks the current section, single column with inline photo on phones |
 | 29 | `29-intake` | Guided consultation-request builder | Five steps with progress, validation and focus management; licensure note for other locations; composes a `mailto:` draft (Gmail or QQ) or copies the text; crisis banner; plain `mailto` form without JS |
 | 30 | [Kinetic](30-kinetic/) | Kinetic typography: letter rise-in headline, marquees that speed up with scroll velocity, magnetic CTA, hover-image post list |
+| 31 | [Terminal](31-terminal/) | Command-line site with clickable commands, Tab completion, history and `#command` deep links; the command outputs are a readable document without JS |
 
 ## Shared pieces
 
