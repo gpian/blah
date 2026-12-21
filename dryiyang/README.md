@@ -25,6 +25,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 17 | `17-margins` | Long-form letter in a Tufte-style layout | Numbered sidenotes and margin figures that collapse into tap-to-open notes on mobile, notes on/off toggle, section tracker, print styles |
 | 18 | `18-library` | Resource hub for articles, videos, WeChat posts and the book | Type and topic filters, search, filter state in the URL, star to save (kept in localStorage) with a saved-items drawer |
 | 19 | `19-orbit` | Radial services menu around Yi's portrait | Ring rotates the chosen service to the top; ARIA tabs with arrow, Home and End keys, swipe, prev and next buttons |
+| 20 | `20-brutalist` | Raw brutalist grid with oversized type and acid yellow | Native `<details>` services index (works without JS), cursor-following post previews, saved Invert colour toggle, WeChat ID copy |
 
 ## Shared pieces
 
