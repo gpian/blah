@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173f35">
+<title>Dr. Yi Yang 杨意 · Card</title>
+<meta name="description" content="Contact card for Dr. Yi Yang, clinical psychologist and supervisor. Therapy in English and Mandarin.">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage">
+  <div class="card3d" id="card3d">
+    <div class="card" id="card">
+      <section class="face face--front" aria-label="Card front">
+        <img class="logo" src="../assets/img/logo-white.png" alt="Dr. Yi Yang 杨意谈心" width="120" height="65">
+        <div class="who">
+          <h1>Dr. Yi Yang <span lang="zh-CN">杨意</span>, Ph.D.</h1>
+          <p>Clinical Psychologist &amp; Supervisor</p>
+          <p class="sub">Adolescents · Adults · Couples · Groups<br>English &amp; <span lang="zh-CN">中文</span> · Licensed in MA &amp; CA</p>
+        </div>
+        <button class="flip" type="button" aria-controls="card" aria-expanded="false" id="flip">Contact details ↻</button>
+      </section>
+      <section class="face face--back" aria-label="Card back">
+        <ul class="lines">
+          <li><span>Phone</span><a href="tel:+16175204966">+1 617 520 4966</a></li>
+          <li><span>Email</span><a href="mailto:yiyangphd@gmail.com">yiyangphd@gmail.com</a></li>
+          <li><span>China</span><a href="mailto:yiyangphd@qq.com">yiyangphd@qq.com</a></li>
+          <li><span>WeChat</span><button type="button" class="copy" data-copy="DrYiYang">DrYiYang <small>copy</small></button></li>
+        </ul>
+        <button class="flip" type="button" id="flipBack">↺ Back</button>
+      </section>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="act act--pri" type="button" id="vcard">Save contact</button>
+    <button class="act" type="button" id="share">Share</button>
+  </div>
+
+  <nav class="links" aria-label="Links">
+    <a href="mailto:yiyangphd@gmail.com?subject=Initial%20consultation"><b>Book an initial consultation</b><span>Email yiyangphd@gmail.com</span></a>
+    <a href="https://tinyurl.com/yiyangphd"><b>Psychology Today profile</b><span>tinyurl.com/yiyangphd</span></a>
+    <a href="https://www.dryiyang.com/book/"><b lang="zh-CN">《我的孩子抑郁了，我却以为他只是不开心》</b><span>My book for parents · 2023</span></a>
+    <a href="https://www.dryiyang.com/blog/"><b>Blog <span lang="zh-CN">文章</span></b><span id="latest">Articles on parenting, studying abroad and growth</span></a>
+    <a href="https://www.youtube.com/@yiyang3170"><b>YouTube</b><span>Talks and interviews</span></a>
+    <a href="https://www.dryiyang.com/"><b>Full website</b><span>dryiyang.com</span></a>
+  </nav>
+
+  <details class="more">
+    <summary>About me</summary>
+    <p>It takes tremendous courage to see a therapist. A safe environment and a trustful relationship are the first things I provide. My specialty lies in promoting the wellness and success of international students and immigrants, and helping repair and grow cross-cultural marriages and parent-child relationships.</p>
+    <p>M.Sc. Oxford · Ph.D. Cornell · Postdoc, Harvard Medical School. Director of China Psychoeducation, Center for Cross Cultural Student Emotional Wellness.</p>
+  </details>
+
+  <p class="fine">In crisis? Call or text 988 (US) or go to the nearest emergency room.</p>
+</main>
+<div class="toast" id="toast" role="status"></div>
+<script src="../assets/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
