@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library — Dr. Yi Yang 杨意 · Articles, videos &amp; book</title>
+<meta name="description" content="Articles, videos and a book by clinical psychologist Dr. Yi Yang on parenting, studying abroad, relationships and growth.">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Source+Serif+4:ital,opsz@0,8..60;1,8..60&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+<header class="top">
+  <a href="#" class="brand"><img src="../assets/img/logo.png" alt="Dr. Yi Yang 杨意谈心" width="110" height="60"></a>
+  <span class="top__title">Library <span lang="zh-CN">资料库</span></span>
+  <button class="saved-btn" id="savedBtn" aria-expanded="false" aria-controls="drawer">Saved <b id="savedCount">0</b></button>
+</header>
+
+<section class="intro">
+  <div>
+    <h1>Reading and watching for families, students and anyone growing.</h1>
+    <p>Articles and videos are in Chinese. They include case stories (<span lang="zh-CN">案例</span>) and explainers (<span lang="zh-CN">科普</span>) on parents and children, studying abroad, relationships and growth. Written by Dr. Yi Yang, clinical psychologist.</p>
+  </div>
+  <a class="book" href="https://www.dryiyang.com/book/">
+    <img src="../assets/img/book.png" alt="" width="310" height="424">
+    <span><small>Book · 2023</small><b lang="zh-CN">我的孩子抑郁了，我却以为他只是不开心</b><em>For parents — signs, how to help, how to prevent</em></span>
+  </a>
+</section>
+
+<section class="controls" aria-label="Filter the library">
+  <div class="search"><label for="q">Search</label><input id="q" type="search" placeholder="Search titles, e.g. 孩子, 焦虑…" autocomplete="off"></div>
+  <div class="row" role="group" aria-label="Type" id="types"></div>
+  <div class="row" role="group" aria-label="Topic" id="topics"></div>
+</section>
+
+<main id="results" tabindex="-1">
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="grid" id="grid"></div>
+  <p class="more">This library shows recent items. Browse all <a href="https://www.dryiyang.com/blog/">130 articles</a> and <a href="https://www.youtube.com/@yiyang3170">videos</a> on the main site, or follow WeChat <span lang="zh-CN">杨意谈心</span> (ID: DrYiYang).</p>
+</main>
+
+<aside class="drawer" id="drawer" aria-label="Saved items" hidden>
+  <div class="drawer__head"><h2>Saved for later</h2><button type="button" id="closeDrawer" aria-label="Close saved items">✕</button></div>
+  <ul id="savedList"></ul>
+  <p class="drawer__empty" id="savedEmpty">Tap ☆ on any item to save it here. Saved items stay on this device.</p>
+</aside>
+
+<footer class="foot">
+  <div>
+    <h2>Talk with Dr. Yang</h2>
+    <p>Therapy in English and Mandarin for adolescents, adults, couples and groups. <a href="mailto:yiyangphd@gmail.com?subject=Initial%20consultation">yiyangphd@gmail.com</a> · <a href="tel:+16175204966">+1 617 520 4966</a></p>
+  </div>
+  <form id="newsletter" method="post" target="_blank" class="nl">
+    <label for="nl">New articles by email</label>
+    <div><input id="nl" type="email" name="EMAIL" required placeholder="you@example.com"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><button type="submit">Subscribe</button></div>
+  </form>
+  <p class="fine">If you are in crisis, call or text 988 (US) or go to the nearest emergency room.</p>
+</footer>
+<script src="../assets/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -69,7 +69,8 @@ const designs = [
   ["14-panorama", "Panorama", "Cinematic horizontal panels driven by vertical scroll on desktop (arrow keys work too), falling back to stacked sections on mobile.", ["horizontal scroll", "dark"], ["#1e1a17", "#d9774b", "#f3e9dc"]],
   ["15-conversation", "Conversation", "A guided Q&A in chat form: visitors tap common questions about therapy and get answers in Dr. Yang’s own words from the site, ending with contact details and crisis help.", ["Q&A", "chat-style"], ["#2f5d50", "#efe9e1", "#ffffff"]],
   ["16-card", "Card", "Mobile link-in-bio page built around a flippable business card: save contact as a vCard, share the page, copy the WeChat ID, and quick links to everything else.", ["link-in-bio", "vCard"], ["#173f35", "#e7c98f", "#f6f1e8"]],
-  ["17-margins", "Margins", "The site as a long-form letter in a Tufte-style book layout: Garamond text with numbered sidenotes and margin figures for credentials, translations and the book.", ["long-form", "sidenotes"], ["#fffff8", "#111111", "#7a2e1d"]]
+  ["17-margins", "Margins", "The site as a long-form letter in a Tufte-style book layout: Garamond text with numbered sidenotes and margin figures for credentials, translations and the book.", ["long-form", "sidenotes"], ["#fffff8", "#111111", "#7a2e1d"]],
+  ["18-library", "Library", "A resource hub that puts articles, videos, WeChat posts and the book in one filterable library, with search, shareable filter URLs and a “saved for later” drawer.", ["resource hub", "search"], ["#1f5f8b", "#f7f6f2", "#b7791f"]]
 ];
 const tags = ["all", ...new Set(designs.flatMap(d => d[3]))];
 const grid = document.getElementById("grid"), filters = document.getElementById("filters");

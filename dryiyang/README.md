@@ -23,6 +23,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 15 | `15-conversation` | Guided Q&A in chat form | Tap-to-ask questions answered with text from the site (not a live chat or AI), typing indicator, contact and crisis cards |
 | 16 | `16-card` | Mobile link-in-bio with a flippable business card | Save contact (.vcf download), Web Share / copy link, WeChat ID copy, tilt-on-hover card |
 | 17 | `17-margins` | Long-form letter in a Tufte-style layout | Numbered sidenotes and margin figures that collapse into tap-to-open notes on mobile, notes on/off toggle, section tracker, print styles |
+| 18 | `18-library` | Resource hub for articles, videos, WeChat posts and the book | Type and topic filters, search, filter state in the URL, star to save (kept in localStorage) with a saved-items drawer |
 
 ## Shared pieces
 
