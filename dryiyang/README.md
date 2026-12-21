@@ -1,0 +1,32 @@
+# dryiyang.com — redesign concepts
+
+Independent redesigns of <https://www.dryiyang.com> (Dr. Yi Yang 杨意, clinical psychologist and supervisor). Every concept uses the site's real content: bio, training, services, testimonials, the book, blog posts and videos. Each is plain HTML, CSS and vanilla JavaScript, with no build step and no frameworks.
+
+Open `index.html` in this folder to browse all concepts from a gallery, or open any `NN-name/index.html` directly.
+
+| # | Folder | Idea | Notable interactions |
+|---|--------|------|----------------------|
+| 01 | `01-serene` | Calm sage and cream single page | EN / 中文 toggle (remembered; follows browser language by default), testimonial carousel, book accordions, "load more" posts |
+| 02 | `02-editorial` | Multi-page magazine (Home, About, Journal, Contact) | Journal category filter plus search, shared header and footer across pages |
+| 03 | `03-bridge` | English and Chinese side by side | View switch EN / both / 中文, training timeline, book tabs with arrow keys, tap-to-copy WeChat ID |
+| 04 | `04-nocturne` | Dark, calm night theme | Guided breathing exercise, full-screen menu (Esc closes), count-up stats, swipeable testimonial stack |
+| 05 | `05-clinic` | Conversion-focused practice site | "Who I help" tabs that prefill the form, FAQ, validated booking form, sticky mobile call bar, Psychologist JSON-LD |
+| 06 | `06-ink` | Chinese-first ink-wash aesthetic | Vertical title, seal stamps, category filter, WeChat copy panel, EN toggle |
+| 07 | `07-bento` | Pastel bento tile grid | "What's on your mind?" topic picker (with crisis numbers), pausable testimonial marquee |
+| 08 | `08-swiss` | Swiss typographic grid | Live Eastern Time clock, accordion service index, writing list filter with a hover image preview, section highlighting |
+| 09 | `09-journey` | Scrollytelling in eight chapters | Sky moves from night to day with scroll progress, chapter rail, changing stage visuals, j / k keys to jump chapters |
+| 10 | `10-garden` | Warm, hand-drawn garden theme | Flip-over seed-packet services, a plant that grows across the book's three advice tabs, mailto contact form |
+
+## Shared pieces
+
+- `assets/data.js` holds the shared content (`window.DRYY`): the 12 latest blog posts with categories, WeChat articles, videos, book store links, and contact details. Several designs render their lists from it.
+- `assets/img/` holds images downloaded from the live site and renamed to ASCII: logo variants, portraits, book cover, endorser photos, and blog and video thumbnails. Large images are resized to 1400px or less.
+- `content/original-site-text.md` holds the text extracted from each page of the original site, kept for reference.
+- `gallery/` holds the screenshots used by the gallery page.
+
+## Notes
+
+- Blog, video and WeChat links point to the live site, so the redesigns don't duplicate the full article archive (about 130 posts).
+- Contact forms open the visitor's email app (`mailto:`) instead of sending data anywhere. Newsletter forms post to the site's existing Brevo (sendinblue) form endpoint.
+- Every design is responsive (checked at 1366px and 390px wide), works with keyboard navigation, keeps its content visible without JavaScript, and respects `prefers-reduced-motion`.
+- Fonts load from Google Fonts. Everything else is local.
