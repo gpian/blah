@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5b5bd6">
+<title>Dr. Yi Yang 杨意 — Companion</title>
+<meta name="description" content="Therapy, reading and videos from Dr. Yi Yang, clinical psychologist working in English and Mandarin.">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="app">
+  <aside class="side">
+    <a href="#/home" class="brand"><img src="../assets/img/mark.png" alt="" width="40" height="40"><span><b>Dr. Yi Yang</b><small>杨意谈心</small></span></a>
+    <nav class="tabs" aria-label="Main">
+      <a href="#/home" data-r="home"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span>Home</span></a>
+      <a href="#/therapy" data-r="therapy"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9.5C1.7 8 4 4 7.5 4c2 0 3.5 1.2 4.5 2.6C13 5.2 14.5 4 16.5 4 20 4 22.3 8 21 11.5 19 16.5 12 21 12 21z"/></svg><span>Therapy</span></a>
+      <a href="#/read" data-r="read"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5"/></svg><span>Read</span></a>
+      <a href="#/watch" data-r="watch"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg><span>Watch</span></a>
+      <a href="#/contact" data-r="contact"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/></svg><span>Contact</span></a>
+    </nav>
+    <div class="side__foot">
+      <a class="side__cta" href="#/contact">Book a consultation</a>
+      <p>Crisis? Call or text <b>988</b> (US)</p>
+    </div>
+  </aside>
+
+  <main id="view" tabindex="-1">
+    <!-- HOME -->
+    <section class="v" data-v="home" aria-labelledby="h-home">
+      <header class="greet">
+        <p class="hello" id="hello">Hello</p>
+        <h1 id="h-home">How are you feeling today?</h1>
+        <p class="muted">Pick what’s closest. I’ll point you to something that may help — articles from my blog, a video, or a way to talk.</p>
+      </header>
+      <div class="moods" role="group" aria-label="How are you feeling?" id="moods"></div>
+      <div class="suggest" id="suggest" aria-live="polite"></div>
+
+      <div class="cards2">
+        <article class="hero-card">
+          <img src="../assets/img/portrait.jpg" alt="Dr. Yi Yang" width="800" height="600">
+          <div>
+            <p class="eyebrow">Clinical psychologist &amp; supervisor</p>
+            <h2>Good company for a courageous journey</h2>
+            <p>I work with adolescents, adults, couples, and groups in English and Mandarin Chinese. My specialty lies in promoting the wellness and success of international students and immigrants, and helping repair and grow cross-cultural marriages and parent-child relationships.</p>
+            <a class="btn" href="#/therapy">Working with me</a>
+          </div>
+        </article>
+        <article class="quote-card">
+          <p class="eyebrow">What worked</p>
+          <blockquote>“It’s the way you look at her. She starts to look at herself the way you look at her and see the person you see.”</blockquote>
+          <p class="muted small">— my supervisor, when I asked what had worked in a treatment</p>
+        </article>
+      </div>
+
+      <h2 class="sec">Latest from the blog</h2>
+      <div class="hscroll" id="home-posts"></div>
+
+      <h2 class="sec">From clients</h2>
+      <div class="hscroll" id="home-voices"></div>
+    </section>
+
+    <!-- THERAPY -->
+    <section class="v" data-v="therapy" aria-labelledby="h-therapy" hidden>
+      <h1 id="h-therapy">Working with me</h1>
+      <p class="lead">It takes tremendous courage to see a therapist. A safe environment and a trustful relationship are the first things I provide.</p>
+      <div class="chips"><span>English &amp; Mandarin</span><span>Licensed in MA &amp; CA</span><span>In person or secure video</span><span>Adolescents · adults · couples · groups</span></div>
+
+      <h2 class="sec">Services</h2>
+      <div class="list" id="services"></div>
+
+      <h2 class="sec">How it works</h2>
+      <ol class="steps">
+        <li><b>Reach out</b><span>Email, call or message on WeChat to arrange an initial consultation.</span></li>
+        <li><b>Initial consultation</b><span>We see whether we are a good fit and what you hope for.</span></li>
+        <li><b>Personalized treatment</b><span>Integrating mindfulness, psychodynamic, CBT, DBT and multicultural approaches.</span></li>
+      </ol>
+
+      <h2 class="sec">Background</h2>
+      <ul class="creds">
+        <li><span>Postdoc</span>Harvard Medical School — Massachusetts Mental Health Center, Beth Israel Deaconess Medical Center, Cambridge Health Alliance</li>
+        <li><span>Ph.D.</span>Cornell University</li>
+        <li><span>M.Sc.</span>University of Oxford</li>
+        <li><span>Now</span>Director of China Psychoeducation, Center for Cross Cultural Student Emotional Wellness (HMS affiliated)</li>
+        <li><span>Talks</span>Harvard, MIT, Columbia University, 北京十一学校, 华南师大附中</li>
+      </ul>
+    </section>
+
+    <!-- READ -->
+    <section class="v" data-v="read" aria-labelledby="h-read" hidden>
+      <h1 id="h-read">Read</h1>
+      <p class="lead">Articles in Chinese on parenting, studying abroad, relationships and growth — 130 on the blog.</p>
+      <div class="search"><label for="q" class="sr">Search articles</label><input id="q" type="search" placeholder="Search titles…"><span id="count" class="muted small"></span></div>
+      <div class="filter" id="cats" role="group" aria-label="Filter by topic"></div>
+      <div class="feed" id="feed"></div>
+      <p class="more"><a class="btn btn--ghost" href="https://www.dryiyang.com/blog/">All articles on dryiyang.com →</a></p>
+
+      <h2 class="sec">The book</h2>
+      <article class="book">
+        <img src="../assets/img/book.png" alt="Book cover" width="310" height="424" loading="lazy">
+        <div>
+          <h3 lang="zh-CN">《我的孩子抑郁了，我却以为他只是不开心》</h3>
+          <p class="muted">China Machine Press, 2023 · for parents of teens with depression</p>
+          <div class="stores" id="stores"></div>
+        </div>
+      </article>
+
+      <h2 class="sec">On WeChat 杨意谈心</h2>
+      <div class="list" id="wechat"></div>
+    </section>
+
+    <!-- WATCH -->
+    <section class="v" data-v="watch" aria-labelledby="h-watch" hidden>
+      <h1 id="h-watch">Watch</h1>
+      <p class="lead">Short talks and interviews in Chinese.</p>
+      <div class="vgrid" id="videos"></div>
+      <p class="more"><a class="btn btn--ghost" href="https://www.youtube.com/@yiyang3170">YouTube channel →</a></p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="v" data-v="contact" aria-labelledby="h-contact" hidden>
+      <h1 id="h-contact">Let’s talk</h1>
+      <p class="lead">Please feel free to contact me for an initial consultation. Take your time finding a therapist you like — you deserve good company for this courageous journey.</p>
+      <div class="actions">
+        <a class="act" href="tel:+16175204966"><b>Call</b><span>+1 617 520 4966</span></a>
+        <a class="act" href="mailto:yiyangphd@gmail.com?subject=Initial%20consultation"><b>Email</b><span>yiyangphd@gmail.com</span></a>
+        <button class="act" id="wx" type="button"><b>WeChat</b><span>DrYiYang · tap to copy</span></button>
+        <a class="act" href="https://tinyurl.com/yiyangphd"><b>Psychology Today</b><span>View profile</span></a>
+      </div>
+      <form class="nl" id="newsletter" method="post" target="_blank">
+        <h2>Get new articles by email</h2>
+        <div><label for="nl" class="sr">Email</label><input id="nl" type="email" name="EMAIL" required placeholder="you@example.com"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><button class="btn" type="submit">Subscribe</button></div>
+      </form>
+      <p class="muted small">Also: <a href="mailto:yiyangphd@qq.com">yiyangphd@qq.com</a>. Please don’t send sensitive health information by email. If you are in crisis, call or text 988 (US) or go to the nearest emergency room.</p>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="../assets/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
