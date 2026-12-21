@@ -16,6 +16,10 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 08 | `08-swiss` | Swiss typographic grid | Live Eastern Time clock, accordion service index, writing list filter with a hover image preview, section highlighting |
 | 09 | `09-journey` | Scrollytelling in eight chapters | Sky moves from night to day with scroll progress, chapter rail, changing stage visuals, j / k keys to jump chapters |
 | 10 | `10-garden` | Warm, hand-drawn garden theme | Flip-over seed-packet services, a plant that grows across the book's three advice tabs, mailto contact form |
+| 11 | `11-companion` | App-style site with hash-routed views | "How are you feeling?" check-in that suggests posts and videos (with crisis numbers), searchable article feed, bottom tab bar on mobile |
+| 12 | `12-riso` | Two-colour risograph zine | Duotone halftone photos, overprinted type that slips on scroll, ticker, tear-off contact tabs (WeChat tab copies the ID) |
+| 13 | `13-essential` | Accessibility-first, text-only | System fonts, AAA contrast, saved text-size and dark-mode controls, print stylesheet, works fully without JavaScript |
+| 14 | `14-panorama` | Cinematic horizontal panels | Vertical scroll drives the horizontal track on desktop, arrow keys step panels, stacked layout on mobile |
 
 ## Shared pieces
 
@@ -28,5 +32,5 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 
 - Blog, video and WeChat links point to the live site, so the redesigns don't duplicate the full article archive (about 130 posts).
 - Contact forms open the visitor's email app (`mailto:`) instead of sending data anywhere. Newsletter forms post to the site's existing Brevo (sendinblue) form endpoint.
-- Every design is responsive (checked at 1366px and 390px wide), works with keyboard navigation, keeps its content visible without JavaScript, and respects `prefers-reduced-motion`.
+- Every design is responsive (checked at 1366px and 390px wide), works with keyboard navigation, and respects `prefers-reduced-motion`. Most keep their core text visible without JavaScript. `13-essential` works fully without it, while `11-companion` (a client-side app) needs it.
 - Fonts load from Google Fonts. Everything else is local.

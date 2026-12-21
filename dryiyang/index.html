@@ -62,7 +62,11 @@ const designs = [
   ["07-bento", "Bento", "Playful pastel tile grid, a “what’s on your mind?” topic picker that points to the right help, and a testimonial marquee.", ["bento grid", "topic picker"], ["#dfeadf", "#fbe2d4", "#dce9f3"]],
   ["08-swiss", "Swiss", "Strict typographic grid in black, white and orange, with a live Eastern-time clock, an accordion service index and a writing list with a hover preview.", ["typographic", "hover preview"], ["#111111", "#f2f1ee", "#ff5a1f"]],
   ["09-journey", "Journey", "Scroll story in eight chapters: the sky moves from night to day as you read, with a chapter progress rail and changing visuals.", ["scrollytelling", "progress rail"], ["#141a2e", "#ffd59e", "#9a6a92"]],
-  ["10-garden", "Garden", "Warm, hand-drawn garden theme: a letter from Yi, roots-and-branches training, flip-over seed-packet services, and a plant that grows through the book’s advice.", ["illustrated", "flip cards"], ["#4f6b3a", "#c8693f", "#f2d27c"]]
+  ["10-garden", "Garden", "Warm, hand-drawn garden theme: a letter from Yi, roots-and-branches training, flip-over seed-packet services, and a plant that grows through the book’s advice.", ["illustrated", "flip cards"], ["#4f6b3a", "#c8693f", "#f2d27c"]],
+  ["11-companion", "Companion", "App-style site with views for Home, Therapy, Read, Watch and Contact. A “how are you feeling?” check-in suggests articles and videos; bottom tab bar on mobile.", ["app-style", "mood check-in"], ["#5b5bd6", "#f4f4fb", "#ff8a65"]],
+  ["12-riso", "Riso", "Two-colour risograph zine with halftone duotone photos, overprinted type, a ticker, “letters to the editor” testimonials and a tear-off contact flyer.", ["zine", "bold"], ["#ff48b0", "#0078bf", "#ffe800"]],
+  ["13-essential", "Essential", "Accessibility-first, text-only page: system fonts, AAA contrast, text-size and dark-mode controls, print styles, and it works fully without JavaScript.", ["accessible", "lightweight"], ["#141414", "#fdfcf9", "#0b4f8a"]],
+  ["14-panorama", "Panorama", "Cinematic horizontal panels driven by vertical scroll on desktop (arrow keys work too), falling back to stacked sections on mobile.", ["horizontal scroll", "dark"], ["#1e1a17", "#d9774b", "#f3e9dc"]]
 ];
 const tags = ["all", ...new Set(designs.flatMap(d => d[3]))];
 const grid = document.getElementById("grid"), filters = document.getElementById("filters");
@@ -77,7 +81,7 @@ grid.innerHTML = designs.map(([dir, name, desc, tg, sw]) => `
       <div class="row"><span class="swatch" aria-hidden="true">${sw.map(c => `<i style="background:${c}"></i>`).join("")}</span><a class="open" href="${dir}/index.html">Open ${name} →</a></div>
     </div>
   </article>`).join("");
-filters.innerHTML = tags.slice(0, 1).concat(["bilingual toggle", "bilingual parallel", "Chinese-first", "multi-page", "dark", "scrollytelling", "illustrated"]).map(t => `<button aria-pressed="${t === "all"}" data-t="${t}">${t === "all" ? "All" : t}</button>`).join("");
+filters.innerHTML = tags.slice(0, 1).concat(["bilingual toggle", "bilingual parallel", "Chinese-first", "multi-page", "dark", "scrollytelling", "illustrated", "app-style", "accessible"]).map(t => `<button aria-pressed="${t === "all"}" data-t="${t}">${t === "all" ? "All" : t}</button>`).join("");
 filters.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   filters.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
