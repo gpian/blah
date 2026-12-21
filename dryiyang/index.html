@@ -68,7 +68,8 @@ const designs = [
   ["13-essential", "Essential", "Accessibility-first, text-only page: system fonts, AAA contrast, text-size and dark-mode controls, print styles, and it works fully without JavaScript.", ["accessible", "lightweight"], ["#141414", "#fdfcf9", "#0b4f8a"]],
   ["14-panorama", "Panorama", "Cinematic horizontal panels driven by vertical scroll on desktop (arrow keys work too), falling back to stacked sections on mobile.", ["horizontal scroll", "dark"], ["#1e1a17", "#d9774b", "#f3e9dc"]],
   ["15-conversation", "Conversation", "A guided Q&A in chat form: visitors tap common questions about therapy and get answers in Dr. Yang’s own words from the site, ending with contact details and crisis help.", ["Q&A", "chat-style"], ["#2f5d50", "#efe9e1", "#ffffff"]],
-  ["16-card", "Card", "Mobile link-in-bio page built around a flippable business card: save contact as a vCard, share the page, copy the WeChat ID, and quick links to everything else.", ["link-in-bio", "vCard"], ["#173f35", "#e7c98f", "#f6f1e8"]]
+  ["16-card", "Card", "Mobile link-in-bio page built around a flippable business card: save contact as a vCard, share the page, copy the WeChat ID, and quick links to everything else.", ["link-in-bio", "vCard"], ["#173f35", "#e7c98f", "#f6f1e8"]],
+  ["17-margins", "Margins", "The site as a long-form letter in a Tufte-style book layout: Garamond text with numbered sidenotes and margin figures for credentials, translations and the book.", ["long-form", "sidenotes"], ["#fffff8", "#111111", "#7a2e1d"]]
 ];
 const tags = ["all", ...new Set(designs.flatMap(d => d[3]))];
 const grid = document.getElementById("grid"), filters = document.getElementById("filters");
@@ -83,7 +84,7 @@ grid.innerHTML = designs.map(([dir, name, desc, tg, sw]) => `
       <div class="row"><span class="swatch" aria-hidden="true">${sw.map(c => `<i style="background:${c}"></i>`).join("")}</span><a class="open" href="${dir}/index.html">Open ${name} →</a></div>
     </div>
   </article>`).join("");
-filters.innerHTML = tags.slice(0, 1).concat(["bilingual toggle", "bilingual parallel", "Chinese-first", "multi-page", "dark", "scrollytelling", "illustrated", "app-style", "accessible"]).map(t => `<button aria-pressed="${t === "all"}" data-t="${t}">${t === "all" ? "All" : t}</button>`).join("");
+filters.innerHTML = tags.slice(0, 1).concat(["bilingual toggle", "bilingual parallel", "Chinese-first", "multi-page", "dark", "scrollytelling", "illustrated", "app-style", "accessible", "long-form"]).map(t => `<button aria-pressed="${t === "all"}" data-t="${t}">${t === "all" ? "All" : t}</button>`).join("");
 filters.addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   filters.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
