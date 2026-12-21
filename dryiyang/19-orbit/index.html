@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Yi Yang 杨意 — Orbit</title>
+<meta name="description" content="Dr. Yi Yang, clinical psychologist and supervisor: therapy, groups, evaluation, consultation and supervision in English and Mandarin.">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Gloock&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr">
+  <a href="#main"><img src="../assets/img/logo.png" alt="Dr. Yi Yang 杨意谈心" width="110" height="60"></a>
+  <nav aria-label="Main"><a href="#orbit-sec">Services</a><a href="#about">About</a><a href="#voices">Voices</a><a href="#contact" class="pill">Contact</a></nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <p class="kicker">Clinical psychologist &amp; supervisor · <span lang="zh-CN">临床心理学家</span></p>
+    <h1>Everything turns on <em>being seen.</em></h1>
+    <p class="lead">I work with adolescents, adults, couples, and groups in English and Mandarin Chinese.</p>
+  </section>
+
+  <section class="orbit-sec" id="orbit-sec" aria-labelledby="orbit-h">
+    <h2 id="orbit-h" class="sr">Services</h2>
+    <div class="orbit" id="orbit">
+      <div class="ring ring--1" aria-hidden="true"></div>
+      <div class="ring ring--2" aria-hidden="true"></div>
+      <div class="center"><img src="../assets/img/portrait-cut.jpg" alt="" width="200" height="200"><span>Yi Yang<br><small lang="zh-CN">杨意</small></span></div>
+      <div class="sats" id="sats" role="tablist" aria-label="Services" aria-orientation="horizontal"></div>
+    </div>
+    <div class="detail" id="detail" role="tabpanel" aria-live="polite" tabindex="0"></div>
+    <p class="hint" id="hint">Use the arrows, or select a service on the orbit.</p>
+    <div class="nav-btns"><button type="button" id="prev" aria-label="Previous service">←</button><button type="button" id="next" aria-label="Next service">→</button></div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <h2 id="about-h">About</h2>
+    <div class="about__grid">
+      <p>It takes tremendous courage to see a therapist. A safe environment and a trustful relationship are the first things I provide. People are complex; your ethnicity, sexuality, spirituality, personality, values, and unique background will be appreciated here.</p>
+      <p>My specialty lies in promoting the wellness and success of international students and immigrants, and helping repair and grow cross-cultural marriages and parent-child relationships. I integrate mindfulness, psychodynamic, cognitive-behavioral, dialectical-behavioral, and multicultural approaches.</p>
+    </div>
+    <ul class="creds">
+      <li><b>Oxford</b><span>M.Sc.</span></li>
+      <li><b>Cornell</b><span>Ph.D.</span></li>
+      <li><b>Harvard Medical School</b><span>Postdoc</span></li>
+      <li><b>MA &amp; CA</b><span>Licensed</span></li>
+    </ul>
+    <blockquote class="big">“It’s the way you look at her. She starts to look at herself the way you look at her and see the person you see.”<cite>— Dr. Yang’s supervisor, on what had worked in a treatment</cite></blockquote>
+  </section>
+
+  <section class="voices" id="voices" aria-labelledby="voices-h">
+    <h2 id="voices-h">Voices</h2>
+    <div class="vrow">
+      <figure><blockquote>“I feel freed from the shame and the intrusive memories that I thought I would have to carry forever.”</blockquote></figure>
+      <figure><blockquote>“I felt seen—gently and patiently understood by Dr. Yang. It was like a warm spring breeze.”</blockquote><figcaption lang="zh-CN">春风拂面</figcaption></figure>
+      <figure><blockquote>“A question that had long confused me was pinpointed by Dr. Yang in just one sentence.”</blockquote><figcaption lang="zh-CN">一语中的</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">You deserve good company for this courageous journey.</h2>
+    <p>Please feel free to contact me for an initial consultation.</p>
+    <div class="cbtns">
+      <a href="mailto:yiyangphd@gmail.com?subject=Initial%20consultation">yiyangphd@gmail.com</a>
+      <a href="tel:+16175204966">+1 617 520 4966</a>
+      <a href="mailto:yiyangphd@qq.com">yiyangphd@qq.com</a>
+      <a href="https://tinyurl.com/yiyangphd">Psychology Today</a>
+    </div>
+    <p class="small">WeChat <span lang="zh-CN">杨意谈心</span> (DrYiYang) · <a href="https://www.dryiyang.com/blog/">Blog</a> · <a href="https://www.youtube.com/@yiyang3170">YouTube</a> · <a href="https://www.dryiyang.com/book/">Book</a></p>
+    <form class="nl" id="newsletter" method="post" target="_blank">
+      <label for="nl">Newsletter</label>
+      <div><input id="nl" type="email" name="EMAIL" required placeholder="you@example.com"><input type="hidden" name="locale" value="en"><input type="hidden" name="html_type" value="simple"><button type="submit">Subscribe</button></div>
+    </form>
+    <p class="small">If you are in crisis, call or text 988 (US) or go to the nearest emergency room.</p>
+  </section>
+</main>
+<script src="../assets/data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
