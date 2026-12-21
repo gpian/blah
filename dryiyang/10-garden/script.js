@@ -11,12 +11,12 @@
 
   /* seed packets (services) */
   const seeds = [
-    ["Individual therapy", "个体治疗", "Depression, anxiety, trauma, grief, adjustment, identity, self-defeating behaviors and dysfunctional close relationships — for adults and adolescents.", "#c8693f"],
-    ["Couples therapy", "伴侣治疗", "Helping repair and grow relationships, including cross-cultural marriages.", "#d99a3c"],
-    ["Groups", "团体", "Past groups include DBT Skills System, social anxiety, anger management, SMART Recovery, meditation, process groups, and support groups for family members.", "#6b8a4a"],
-    ["Evaluation", "心理评估", "Diagnostic interviews, learning disabilities assessment, ADHD assessment and personality tests, with recommendations for your next step.", "#8a6aa0"],
-    ["Schools & organizations", "学校与机构", "Consultation for school counselors working with international students, and workshops for Employee Resource Groups (MIT, Broad Institute of MIT and Harvard).", "#3f7f86"],
-    ["Clinical supervision", "临床督导", "Regular and as-needed supervision and consultation for licensed and to-be-licensed mental health professionals.", "#b0574f"]
+    ["Individual therapy", "个体治疗", "Depression, anxiety, trauma, grief, adjustment, identity, self-defeating behaviors and dysfunctional close relationships — for adults and adolescents.", "#b0552c"],
+    ["Couples therapy", "伴侣治疗", "Helping repair and grow relationships, including cross-cultural marriages.", "#8a5a12"],
+    ["Groups", "团体", "Past groups include DBT Skills System, social anxiety, anger management, SMART Recovery, meditation, process groups, and support groups for family members.", "#55753a"],
+    ["Evaluation", "心理评估", "Diagnostic interviews, learning disabilities assessment, ADHD assessment and personality tests, with recommendations for your next step.", "#7a5891"],
+    ["Schools & organizations", "学校与机构", "Consultation for school counselors working with international students, and workshops for Employee Resource Groups (MIT, Broad Institute of MIT and Harvard).", "#336d73"],
+    ["Clinical supervision", "临床督导", "Regular and as-needed supervision and consultation for licensed and to-be-licensed mental health professionals.", "#a14840"]
   ];
   $("#packets").innerHTML = seeds.map(([en, zh, d, c], i) => `
     <button class="packet" style="--c:${c}" aria-pressed="false" aria-label="${esc(en)} — show details">

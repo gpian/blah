@@ -1,7 +1,7 @@
 :root {
   --paper: #f5efe0;
-  --pink: #ff48b0;
-  --blue: #0078bf;
+  --pink: #c9117a;
+  --blue: #006aa8;
   --yellow: #ffe800;
   --ink: #1d1b2c;
   --slip: 0px;
@@ -78,7 +78,7 @@ section { padding: clamp(3rem, 7vw, 6rem) 5vw; }
 .svc { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 0; border-top: 3px solid var(--paper); }
 .svc li { padding: 1.5rem 1.3rem 1.8rem; border-bottom: 3px solid var(--paper); border-right: 3px solid var(--paper); position: relative; transition: background .2s, color .2s; }
 .svc li:hover { background: var(--yellow); color: var(--ink); }
-.svc .n { font: 400 3rem/1 var(--display); color: var(--pink); display: block; margin-bottom: .5rem; mix-blend-mode: normal; }
+.svc .n { font: 400 3rem/1 var(--display); color: var(--yellow); display: block; margin-bottom: .5rem; mix-blend-mode: normal; }
 .svc h3 { font-size: 1.5rem; text-transform: uppercase; margin-bottom: .6rem; }
 .svc p { margin: 0; font-size: .95rem; }
 

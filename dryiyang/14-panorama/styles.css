@@ -148,3 +148,4 @@ body:not(.is-h) .hint { display: none; }
   body.is-h .panel > * { transition: none; }
   body.is-h .panel:not(.seen) > *:not(.p-intro__img) { opacity: 1; transform: none; }
 }
+.p-voices .num, .p-voices blockquote[lang="zh-CN"] { color: #a4492a; }

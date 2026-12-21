@@ -3,7 +3,7 @@
   --paper: #fffaf0;
   --moss: #4f6b3a;
   --moss-d: #33482a;
-  --terra: #c8693f;
+  --terra: #b0552c;
   --butter: #f2d27c;
   --ink: #2d2a24;
   --soft: #6b645a;
@@ -172,7 +172,7 @@ html.js .grow { animation: grow 1.6s cubic-bezier(.2, 1.4, .4, 1) both .2s; tran
 #cform [aria-invalid="true"] { outline: 3px solid var(--butter); }
 #cform .btn { background: var(--butter); color: var(--moss-d); box-shadow: 0 4px 0 #c9a54a; justify-self: start; }
 .err { grid-column: 1 / -1; margin: 0; color: var(--butter); font-weight: 700; min-height: 1em; }
-.tiny { grid-column: 1 / -1; font-size: .8rem; opacity: .8; margin: 0; }
+.tiny { grid-column: 1 / -1; font-size: .8rem; margin: 0; }
 .contact__side dl { margin: 0; display: grid; gap: .2rem; }
 .contact__side dt { font: 700 1.5rem var(--hand); color: var(--terra); margin-top: .8rem; }
 .contact__side dd { margin: 0; }
