@@ -33,6 +33,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 25 | `25-bauhaus` | Bauhaus geometry in red, blue and yellow | Shape tiles as an accordion (one open, `aria-expanded`, all open without JS), pointer-parallax hero composition, colour-block contact grid |
 | 26 | `26-papercut` | Layered paper landscape with parallax depth | Four SVG hill layers moving at different speeds, SVG-noise paper texture, cards unfold (rotateX) on entry, header turns solid on scroll, static with reduced motion |
 | 27 | `27-desktop` | A made-up desktop OS with draggable windows | Pointer-captured window dragging, focus-to-front, Esc closes and returns focus to its icon, dock of open windows, full-screen sheets on phones, plain stacked sections without JS |
+| 28 | `28-split` | Split screen with a sticky, crossfading image panel | Panel and progress dots follow the section crossing mid-screen, header link marks the current section, single column with inline photo on phones |
 
 ## Shared pieces
 
