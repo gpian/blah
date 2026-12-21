@@ -27,6 +27,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 19 | `19-orbit` | Radial services menu around Yi's portrait | Ring rotates the chosen service to the top; ARIA tabs with arrow, Home and End keys, swipe, prev and next buttons |
 | 20 | `20-brutalist` | Raw brutalist grid with oversized type and acid yellow | Native `<details>` services index (works without JS), cursor-following post previews, saved Invert colour toggle, WeChat ID copy |
 | 21 | `21-deck` | Keynote-style slide deck in 16 slides | Arrow, Page, Home and End keys, swipe, progress bar, `#/n` slide URLs, overview grid (O or Esc), inactive slides inert, stacks without JS |
+| 22 | `22-atlas` | Cartographic journey on a dot-matrix world map | Inline SVG land dots generated from Natural Earth (world-atlas), animated route arcs, stop list with arrow keys, play/pause, mobile map pans to the current stop |
 
 ## Shared pieces
 
