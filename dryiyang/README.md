@@ -37,6 +37,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 29 | `29-intake` | Guided consultation-request builder | Five steps with progress, validation and focus management; licensure note for other locations; composes a `mailto:` draft (Gmail or QQ) or copies the text; crisis banner; plain `mailto` form without JS |
 | 30 | [Kinetic](30-kinetic/) | Kinetic typography: letter rise-in headline, marquees that speed up with scroll velocity, magnetic CTA, hover-image post list |
 | 31 | [Terminal](31-terminal/) | Command-line site with clickable commands, Tab completion, history and `#command` deep links; the command outputs are a readable document without JS |
+| 32 | [Exhibition](32-exhibition/) | Museum hall: vertical scroll drives a horizontal walk through rooms with wall labels; keyboard focus and nav links scroll the hall; plain vertical rooms on phones, without JS or with reduced motion |
 
 ## Shared pieces
 
