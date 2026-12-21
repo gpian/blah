@@ -66,7 +66,8 @@ const designs = [
   ["11-companion", "Companion", "App-style site with views for Home, Therapy, Read, Watch and Contact. A “how are you feeling?” check-in suggests articles and videos; bottom tab bar on mobile.", ["app-style", "mood check-in"], ["#5b5bd6", "#f4f4fb", "#ff8a65"]],
   ["12-riso", "Riso", "Two-colour risograph zine with halftone duotone photos, overprinted type, a ticker, “letters to the editor” testimonials and a tear-off contact flyer.", ["zine", "bold"], ["#ff48b0", "#0078bf", "#ffe800"]],
   ["13-essential", "Essential", "Accessibility-first, text-only page: system fonts, AAA contrast, text-size and dark-mode controls, print styles, and it works fully without JavaScript.", ["accessible", "lightweight"], ["#141414", "#fdfcf9", "#0b4f8a"]],
-  ["14-panorama", "Panorama", "Cinematic horizontal panels driven by vertical scroll on desktop (arrow keys work too), falling back to stacked sections on mobile.", ["horizontal scroll", "dark"], ["#1e1a17", "#d9774b", "#f3e9dc"]]
+  ["14-panorama", "Panorama", "Cinematic horizontal panels driven by vertical scroll on desktop (arrow keys work too), falling back to stacked sections on mobile.", ["horizontal scroll", "dark"], ["#1e1a17", "#d9774b", "#f3e9dc"]],
+  ["15-conversation", "Conversation", "A guided Q&A in chat form: visitors tap common questions about therapy and get answers in Dr. Yang’s own words from the site, ending with contact details and crisis help.", ["Q&A", "chat-style"], ["#2f5d50", "#efe9e1", "#ffffff"]]
 ];
 const tags = ["all", ...new Set(designs.flatMap(d => d[3]))];
 const grid = document.getElementById("grid"), filters = document.getElementById("filters");

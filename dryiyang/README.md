@@ -20,6 +20,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 12 | `12-riso` | Two-colour risograph zine | Duotone halftone photos, overprinted type that slips on scroll, ticker, tear-off contact tabs (WeChat tab copies the ID) |
 | 13 | `13-essential` | Accessibility-first, text-only | System fonts, AAA contrast, saved text-size and dark-mode controls, print stylesheet, works fully without JavaScript |
 | 14 | `14-panorama` | Cinematic horizontal panels | Vertical scroll drives the horizontal track on desktop, arrow keys step panels, stacked layout on mobile |
+| 15 | `15-conversation` | Guided Q&A in chat form | Tap-to-ask questions answered with text from the site (not a live chat or AI), typing indicator, contact and crisis cards |
 
 ## Shared pieces
 
@@ -33,4 +34,5 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 - Blog, video and WeChat links point to the live site, so the redesigns don't duplicate the full article archive (about 130 posts).
 - Contact forms open the visitor's email app (`mailto:`) instead of sending data anywhere. Newsletter forms post to the site's existing Brevo (sendinblue) form endpoint.
 - Every design is responsive (checked at 1366px and 390px wide), works with keyboard navigation, and respects `prefers-reduced-motion`. Most keep their core text visible without JavaScript. `13-essential` works fully without it, while `11-companion` (a client-side app) needs it.
-- Fonts load from Google Fonts. Everything else is local.
+- Every page passes an automated axe-core WCAG 2 A/AA check (desktop, default state).
+- Fonts load from Google Fonts, except `13-essential`, which uses system fonts. Everything else is local.
