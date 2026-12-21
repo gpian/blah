@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Yi Yang 杨意 — Request a consultation</title>
+<meta name="description" content="Request an initial consultation with Dr. Yi Yang, clinical psychologist, in English or Mandarin.">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gelasio:ital,wght@0,500;0,600;1,500&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="crisis" role="note"><strong>In crisis?</strong> Call or text <a href="tel:988">988</a> (US) or go to the nearest emergency room. This page is for non-urgent requests.</div>
+<header class="hdr">
+  <a class="brand" href="#main"><img src="../assets/img/logo.png" alt="Dr. Yi Yang 杨意谈心" width="96" height="52"></a>
+  <a class="back" href="../index.html">All redesigns</a>
+</header>
+
+<main id="main" class="wrap">
+  <aside class="side">
+    <img src="../assets/img/portrait-cut.jpg" alt="Dr. Yi Yang" width="160" height="160">
+    <h1>Request an initial consultation</h1>
+    <p class="quote">“It takes tremendous courage to see a therapist. A safe environment and a trustful relationship are the first things I provide.”</p>
+    <p>Please feel free to contact me for an initial consultation. And take your time finding a therapist you like, who seems open-minded and non-defensive, or who you feel appreciates your unique challenges and hopes.</p>
+    <ul class="facts">
+      <li>Licensed in Massachusetts and California</li>
+      <li>English and Mandarin <span lang="zh-CN">（汉语 · 英语）</span></li>
+      <li>Secure, HIPAA-compliant video sessions</li>
+      <li>Adolescents, adults, couples and groups</li>
+    </ul>
+    <p class="small">Prefer to reach out directly? <a href="tel:+16175204966">+1 617 520 4966</a> · <a href="mailto:yiyangphd@gmail.com">yiyangphd@gmail.com</a> · WeChat DrYiYang</p>
+  </aside>
+
+  <section class="flowbox" aria-labelledby="form-h">
+    <h2 id="form-h" class="sr">Consultation request</h2>
+    <div class="progress js-only" aria-hidden="true"><div class="bar"><i id="fill"></i></div><span id="stepnum"></span></div>
+    <form id="intake" action="mailto:yiyangphd@gmail.com" method="post" enctype="text/plain" novalidate>
+
+      <fieldset class="step" data-step="1">
+        <legend><span class="q">Who is the consultation for?</span><span class="zh" lang="zh-CN">咨询对象</span></legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="for" value="Myself (adult)" required><span>Myself</span></label>
+          <label class="choice"><input type="radio" name="for" value="My teenager / adolescent"><span>My teenager</span></label>
+          <label class="choice"><input type="radio" name="for" value="Us as a couple"><span>Us as a couple</span></label>
+          <label class="choice"><input type="radio" name="for" value="Our family / parent-child relationship"><span>Parent &amp; child</span></label>
+          <label class="choice"><input type="radio" name="for" value="Joining a group"><span>Joining a group</span></label>
+          <label class="choice"><input type="radio" name="for" value="Psychological evaluation"><span>An evaluation</span></label>
+          <label class="choice"><input type="radio" name="for" value="Clinical supervision (I am a clinician)"><span>Supervision</span></label>
+          <label class="choice"><input type="radio" name="for" value="A school or organization (consultation, workshop or talk)"><span>A school or organization</span></label>
+        </div>
+        <p class="err" id="err-1" hidden>Please choose one option to continue.</p>
+      </fieldset>
+
+      <fieldset class="step" data-step="2">
+        <legend><span class="q">Which language would you prefer?</span><span class="zh" lang="zh-CN">语言</span></legend>
+        <div class="choices choices--3">
+          <label class="choice"><input type="radio" name="language" value="English" checked><span>English</span></label>
+          <label class="choice"><input type="radio" name="language" value="Mandarin 中文"><span lang="zh-CN">中文</span></label>
+          <label class="choice"><input type="radio" name="language" value="Either"><span>Either</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="3">
+        <legend><span class="q">What would you like help with?</span><span class="zh" lang="zh-CN">可多选，可跳过</span></legend>
+        <p class="hint">Optional — choose any that fit, or skip this step.</p>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" name="topics" value="Depression"><span>Depression</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Anxiety"><span>Anxiety</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Trauma"><span>Trauma</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Grief"><span>Grief</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Adjustment"><span>Adjustment</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Identity"><span>Identity</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Stress"><span>Stress</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Shame"><span>Shame</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Self-defeating behaviors"><span>Self-defeating behaviors</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Close relationships"><span>Close relationships</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Cross-cultural marriage"><span>Cross-cultural marriage</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Parent-child relationship"><span>Parent-child relationship</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Studying or living abroad"><span>Studying or living abroad</span></label>
+          <label class="chip"><input type="checkbox" name="topics" value="Not sure yet"><span>Not sure yet</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="step" data-step="4">
+        <legend><span class="q">Where will you be during sessions?</span><span class="zh" lang="zh-CN">所在地</span></legend>
+        <div class="choices choices--3">
+          <label class="choice"><input type="radio" name="location" value="Massachusetts"><span>Massachusetts</span></label>
+          <label class="choice"><input type="radio" name="location" value="California"><span>California</span></label>
+          <label class="choice"><input type="radio" name="location" value="Somewhere else"><span>Somewhere else</span></label>
+        </div>
+        <p class="note" id="loc-note" hidden>Dr. Yang is licensed in Massachusetts and California. If you will be somewhere else, mention it in your message and she can let you know what is possible.</p>
+      </fieldset>
+
+      <fieldset class="step" data-step="5">
+        <legend><span class="q">How can she reach you?</span><span class="zh" lang="zh-CN">联系方式</span></legend>
+        <div class="fields">
+          <label for="f-name">Your name <span class="opt">(or how you’d like to be addressed)</span></label>
+          <input id="f-name" name="name" type="text" autocomplete="name">
+          <label for="f-reach">Best way to reply <span class="opt">(email, phone or WeChat ID)</span></label>
+          <input id="f-reach" name="reply_to" type="text" autocomplete="email">
+          <label for="f-msg">Anything you’d like to add <span class="opt">(optional — please keep it brief)</span></label>
+          <textarea id="f-msg" name="message" rows="4"></textarea>
+        </div>
+        <p class="privacy">Nothing is sent from this page. The final step opens your own email app with a draft you can read and edit first. Email is not a secure channel, so share only what you’re comfortable with.</p>
+      </fieldset>
+
+      <section class="step review" data-step="6" aria-labelledby="rv-h">
+        <h3 id="rv-h" class="q" tabindex="-1">Review your request</h3>
+        <pre class="draft" id="draft"></pre>
+        <div class="send">
+          <a class="btn" id="send-gmail" href="mailto:yiyangphd@gmail.com">Open email draft</a>
+          <a class="btn ghost" id="send-qq" href="mailto:yiyangphd@qq.com">Use the QQ address instead</a>
+          <button type="button" class="btn ghost" id="copy">Copy text</button>
+        </div>
+        <p class="small" id="copied" role="status" aria-live="polite"></p>
+      </section>
+
+      <div class="nav js-only">
+        <button type="button" class="btn ghost" id="prev">Back</button>
+        <button type="button" class="btn" id="next">Continue</button>
+      </div>
+      <noscript><button type="submit" class="btn">Send by email</button></noscript>
+    </form>
+  </section>
+</main>
+<footer class="foot">
+  <p>© Dr. Yi Yang <span lang="zh-CN">杨意</span> · Content from dryiyang.com · <a href="https://tinyurl.com/yiyangphd">Psychology Today</a> · <a href="https://www.youtube.com/@yiyang3170">YouTube</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
