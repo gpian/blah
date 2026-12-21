@@ -43,6 +43,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 35 | [Daylight](35-daylight/) | Scroll-driven sky that interpolates through six colour stops (dawn → night) with a sun/moon on an SVG arc, stars at night, and an hour-of-day header that tracks the section in view |
 | 36 | [Comic](36-comic/) | Pop-art comic grid with halftone photo panels, captions and speech bubbles quoting the site; panels pop in on scroll; guided reading mode (arrow keys, Esc) focuses one panel at a time |
 | 37 | [The Room](37-room/) | Generated isometric SVG room (`room-generator.py`) whose objects are focusable links that open the matching section in a side panel; hover captions, chip list alternative, `#section` deep links; all sections stacked without JS |
+| 38 | [Network](38-network/) | Hand-rolled force layout (no library) of categories ↔ posts, fitted to the canvas, gently floating; topic buttons and graph nodes filter the article list with a live status; list works without JS |
 
 ## Shared pieces
 
