@@ -29,6 +29,7 @@ Open `index.html` in this folder to browse all concepts from a gallery, or open 
 | 21 | `21-deck` | Keynote-style slide deck in 16 slides | Arrow, Page, Home and End keys, swipe, progress bar, `#/n` slide URLs, overview grid (O or Esc), inactive slides inert, stacks without JS |
 | 22 | `22-atlas` | Cartographic journey on a dot-matrix world map | Inline SVG land dots generated from Natural Earth (world-atlas), animated route arcs, stop list with arrow keys, play/pause, mobile map pans to the current stop |
 | 23 | `23-broadsheet` | Newspaper front page with a blackletter masthead | English / 中文 edition toggle using the site’s own Chinese page (saved), today’s dateline, CSS columns, print stylesheet and print button |
+| 24 | `24-aurora` | Dark aurora sky with frosted-glass cards | CSS-only drifting aurora, scroll-linked word-by-word reveal (full text kept for screen readers), pointer glow and tilt on fine pointers, all motion off with reduced motion |
 
 ## Shared pieces
 

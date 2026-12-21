@@ -75,7 +75,8 @@ const designs = [
   ["20-brutalist", "Brutalist", "Raw grid lines, giant uppercase type and an acid-yellow highlight. Services are a numbered index of expanding rows, blog titles show a cursor-following image preview, and an Invert button flips the whole page.", ["bold", "typographic"], ["#111111", "#efede6", "#e4ff3d"]],
   ["21-deck", "Deck", "The site as a 16-slide keynote: arrow keys, swipe or buttons to advance, a progress bar, shareable slide links and an overview grid (press O). Without JavaScript the slides simply stack.", ["interactive", "presentation"], ["#14213d", "#f6efe4", "#f2b880"]],
   ["22-atlas", "Atlas", "A cartographic page whose dot-matrix world map traces Yi’s route from Wuhan to Oxford, Cornell and Boston and back to China in talks and writing. Step through the stops or press play to draw each arc.", ["interactive", "map"], ["#1d2f4a", "#f3efe6", "#b3261e"]],
-  ["23-broadsheet", "Broadsheet", "A bilingual newspaper front page: blackletter masthead, justified columns, testimonials as letters to the editor, book endorsements as reviews and an index of articles. Switch between English and 中文 editions, or print it.", ["editorial", "bilingual"], ["#1a1a1a", "#f4f0e6", "#9c1c1c"]]
+  ["23-broadsheet", "Broadsheet", "A bilingual newspaper front page: blackletter masthead, justified columns, testimonials as letters to the editor, book endorsements as reviews and an index of articles. Switch between English and 中文 editions, or print it.", ["editorial", "bilingual"], ["#1a1a1a", "#f4f0e6", "#9c1c1c"]],
+  ["24-aurora", "Aurora", "A dark night sky with slowly drifting aurora light. The approach statement lights up word by word as you scroll, and frosted-glass cards glow under the cursor and tilt gently.", ["dark", "scroll effects"], ["#070b1a", "#5eead4", "#a78bfa"]]
 ];
 const tags = ["all", ...new Set(designs.flatMap(d => d[3]))];
 const grid = document.getElementById("grid"), filters = document.getElementById("filters");
