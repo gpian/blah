@@ -1,0 +1,11 @@
+<ol class="entries">
+{% for post in posts %}
+  <li>
+    <time datetime="{{ post.date }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+    <div>
+      <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+      <p>{{ post.excerpt }}</p>
+    </div>
+  </li>
+{% endfor %}
+</ol>

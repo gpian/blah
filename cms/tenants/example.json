@@ -1,0 +1,12 @@
+{
+  "id": "example",
+  "siteName": "Example Company",
+  "adminEmail": "owner@example.com",
+  "region": "us-east-1",
+  "domainName": "example.com",
+  "redirectDomains": ["www.example.com"],
+  "adminDomainName": "admin.example.com",
+  "hostedZoneId": "Z0123456789EXAMPLE",
+  "hostedZoneName": "example.com",
+  "tags": { "customer": "example" }
+}

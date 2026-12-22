@@ -1,0 +1,12 @@
+<article class="wrap prose">
+  {% if page.path != '' %}<h1>{{ page.title }}</h1>{% endif %}
+  <p class="lede">{{ page.excerpt }}</p>
+  {% if settings.button_label != '' %}<p><a class="button" href="{{ settings.button_url }}">{{ settings.button_label }}</a></p>{% endif %}
+  {{ page.content | raw }}
+</article>
+{% if settings.show_recent and posts.size > 0 %}
+<section class="wrap recent">
+  {% assign recent = posts | slice: 0, 5 %}
+  {% render 'partials/post-list', posts: recent %}
+</section>
+{% endif %}

@@ -1,0 +1,13 @@
+<header class="masthead">
+  <a class="brand" href="/">{% if site.logo != '' %}<img src="{{ site.logo }}" alt="{{ site.title }}">{% else %}{{ site.title }}{% endif %}</a>
+  {% if site.tagline != '' %}<p>{{ site.tagline }}</p>{% endif %}
+  {% if site.menus.main.size > 0 %}
+  <nav aria-label="Main">
+    <ul>
+      {% for item in site.menus.main %}
+      <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+  {% endif %}
+</header>

@@ -1,0 +1,12 @@
+<section class="wrap">
+  <h1>{% if list.tag != '' %}Posts tagged “{{ list.tag }}”{% else %}{{ list.title }}{% endif %}</h1>
+  {% if list.posts.size == 0 %}<p>Nothing has been published yet.</p>{% endif %}
+  {% render 'partials/post-list', posts: list.posts %}
+  {% if list.pages > 1 %}
+  <nav class="pager" aria-label="Pages">
+    {% if list.prev_url != '' %}<a href="{{ list.prev_url }}" rel="prev">Newer posts</a>{% endif %}
+    <span>Page {{ list.page }} of {{ list.pages }}</span>
+    {% if list.next_url != '' %}<a href="{{ list.next_url }}" rel="next">Older posts</a>{% endif %}
+  </nav>
+  {% endif %}
+</section>

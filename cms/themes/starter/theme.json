@@ -1,0 +1,14 @@
+{
+  "name": "Starter",
+  "description": "Clean and neutral, for business and project sites.",
+  "settings": [
+    { "key": "accent", "label": "Accent color", "type": "color", "default": "#1f5eff" },
+    { "key": "background", "label": "Background color", "type": "color", "default": "#ffffff" },
+    { "key": "text", "label": "Text color", "type": "color", "default": "#1b1f29" },
+    { "key": "font", "label": "Font", "type": "select", "default": "sans", "options": [
+      { "value": "sans", "label": "Sans-serif" }, { "value": "serif", "label": "Serif" }, { "value": "mono", "label": "Monospace" } ] },
+    { "key": "button_label", "label": "Landing page button text", "type": "text", "default": "" },
+    { "key": "button_url", "label": "Landing page button link", "type": "text", "default": "/" },
+    { "key": "show_recent", "label": "Show recent posts on landing pages", "type": "boolean", "default": true }
+  ]
+}

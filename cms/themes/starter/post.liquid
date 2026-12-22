@@ -1,0 +1,11 @@
+<article class="wrap prose">
+  <h1>{{ page.title }}</h1>
+  <p class="meta"><time datetime="{{ page.date }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
+  {% if page.image != '' %}<img class="cover" src="{{ page.image }}" alt="">{% endif %}
+  {{ page.content | raw }}
+  {% if page.tags.size > 0 %}
+  <ul class="tags" aria-label="Tags">
+    {% for tag in page.tags %}<li><a href="{{ tag | tag_url }}">{{ tag }}</a></li>{% endfor %}
+  </ul>
+  {% endif %}
+</article>

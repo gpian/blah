@@ -1,0 +1,12 @@
+{
+  "name": "Journal",
+  "description": "A narrow serif column for writing. Best for blogs and essays.",
+  "extends": "starter",
+  "settings": [
+    { "key": "accent", "label": "Accent color", "type": "color", "default": "#9b2d1f" },
+    { "key": "background", "label": "Background color", "type": "color", "default": "#fdfcf9" },
+    { "key": "text", "label": "Text color", "type": "color", "default": "#23211e" },
+    { "key": "font", "label": "Font", "type": "select", "default": "serif", "options": [
+      { "value": "serif", "label": "Serif" }, { "value": "sans", "label": "Sans-serif" } ] }
+  ]
+}

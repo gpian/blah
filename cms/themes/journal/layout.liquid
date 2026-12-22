@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="{{ site.language }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>:root { --accent: {{ settings.accent }}; --bg: {{ settings.background }}; --text: {{ settings.text }}; }</style>
+<link rel="stylesheet" href="{{ 'style.css' | asset_url }}">
+<link rel="stylesheet" href="{{ 'journal.css' | asset_url }}">
+{{ head | raw }}
+</head>
+<body class="font-{{ settings.font }}">
+<a class="skip" href="#main">Skip to content</a>
+{% render 'partials/header', site: site, page: page %}
+<main id="main">
+{{ content | raw }}
+</main>
+{% render 'partials/footer', site: site %}
+{{ foot | raw }}
+</body>
+</html>

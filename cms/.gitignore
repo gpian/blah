@@ -1,0 +1,7 @@
+node_modules/
+cdk.out/
+.data/
+*.js.map
+# Real tenant configs belong in the registry (or your own directory), not here.
+tenants/*
+!tenants/example.json

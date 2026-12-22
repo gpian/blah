@@ -1,0 +1,15 @@
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">{% if site.logo != '' %}<img src="{{ site.logo }}" alt="{{ site.title }}">{% else %}{{ site.title }}{% endif %}</a>
+    {% if site.menus.main.size > 0 %}
+    <button class="menu-toggle" aria-expanded="false" aria-controls="main-menu" hidden>Menu</button>
+    <nav id="main-menu" aria-label="Main">
+      <ul>
+        {% for item in site.menus.main %}
+        <li><a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    {% endif %}
+  </div>
+</header>

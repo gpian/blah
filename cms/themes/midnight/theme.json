@@ -1,0 +1,10 @@
+{
+  "name": "Midnight",
+  "description": "Starter in dark colors. A small example of a theme that extends another.",
+  "extends": "starter",
+  "settings": [
+    { "key": "accent", "label": "Accent color", "type": "color", "default": "#7cc4ff" },
+    { "key": "background", "label": "Background color", "type": "color", "default": "#10141f" },
+    { "key": "text", "label": "Text color", "type": "color", "default": "#e8ebf2" }
+  ]
+}
